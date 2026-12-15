@@ -36,6 +36,10 @@ html {
   font-size: calc(var(--k) * 13);
   line-height: 1.3;
 }
+/* Hoa, ngọc trai, phong bì… chỉ để trang trí: không được chặn cú bấm vào nút nằm bên dưới */
+.rd img.e {
+  pointer-events: none;
+}
 .rd .ec {
   font-family: 'Ecatherina', cursive;
   line-height: 1.75;
@@ -273,7 +277,8 @@ html {
 }
 .do-place a {
   display: inline-block;
-  margin-top: calc(var(--k) * 7);
+  margin: calc(var(--k) * -3) 0 calc(var(--k) * -10);
+  padding: calc(var(--k) * 10) calc(var(--k) * 22); /* vùng bấm rộng hơn chữ, vị trí chữ giữ nguyên */
   color: inherit;
   font-size: calc(var(--k) * 12.4);
   font-weight: 600;
