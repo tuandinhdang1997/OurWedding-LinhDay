@@ -1,0 +1,55 @@
+# Thiệp cưới nhà gái — Khánh Linh & Đăng Tuấn
+
+Trang đang chạy: https://tuandinhdang1997.github.io/our-wedding-linh-day/
+
+Thiệp nhà trai là dự án riêng, nằm ở thư mục `../wedding-app` và repo `our-wedding`. Sửa bên này không ảnh hưởng bên kia.
+
+## 1. Chạy trên máy
+
+Cần Node.js 20.19 trở lên.
+
+```bash
+npm install
+npm run dev
+```
+
+Khi chạy trên máy, ô nào chưa có thông tin sẽ được tô vàng. Trên trang thật, các ô đó tự ẩn.
+
+## 2. Sửa nội dung
+
+| Muốn sửa | File |
+|---|---|
+| Tên, bố mẹ, tên lễ, ngày giờ, địa điểm, tài khoản mừng cưới, nhạc | [`src/config/wedding.ts`](src/config/wedding.ts) |
+| Timeline, lời Our story, ảnh, màu trang phục | [`src/config/do.ts`](src/config/do.ts) |
+
+Ngày âm lịch, thứ trong tuần và đồng hồ đếm ngược được tính tự động từ `start`.
+
+## 3. Đưa bản mới lên mạng
+
+```bash
+git add -A && git commit -m "Cập nhật nội dung" && git push   # lưu mã nguồn lên nhánh main
+npm run deploy                                                 # build và đẩy lên nhánh gh-pages
+```
+
+Khoảng 1 phút sau trang sẽ cập nhật.
+
+## 4. Gửi thiệp cho khách
+
+Mở https://tuandinhdang1997.github.io/our-wedding-linh-day/#tao-link, dán danh sách tên (mỗi người một dòng) rồi sao chép link riêng của từng khách. Thêm `?to=Anh+Nam` vào cuối link cũng được.
+
+## 5. Xác nhận tham dự
+
+Phản hồi gửi về Google Sheet dùng chung với thiệp nhà trai. Cột "Khách của" ghi kèm ngày lễ, ví dụ `Nhà Gái (27/12)`, để biết khách trả lời từ thiệp nhà gái. Trong tab **LoiChuc**, lời chúc chỉ hiện lên trang sau khi được tích ô "Duyệt"; lời chúc đã duyệt hiện trên cả hai thiệp.
+
+Code của Google Apps Script: [`docs/apps-script.gs`](docs/apps-script.gs).
+
+## 6. Ảnh, hình trang trí và nhạc
+
+Ảnh và nhạc gốc nằm ở thư mục cha và chỉ được đọc, không bị sửa.
+
+- `npm run images`: tạo lại ảnh web từ ảnh gốc.
+- `npm run images:wide`: cắt lại ảnh ngang theo `src/data/wide.json`.
+- `npm run do:assets`: chuyển hình trang trí trong `../tai-nguyen` thành ảnh web.
+- `npm run audio`: nén nhạc (cần `ffmpeg`).
+
+Bố cục và bộ hình trang trí theo mẫu của JMII Wedding; chủ dự án xác nhận đã được họ cho phép dùng. Ba bài hát đều có bản quyền, nên trang được gắn `noindex` và chỉ nên gửi link cho khách mời.
