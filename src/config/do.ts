@@ -26,7 +26,7 @@ export const red = {
   story:
     'Tình yêu của anh và em là một hành trình kỳ diệu, vượt qua bao thử thách để cùng nhau bước đến ngày trọng đại\n– đám cưới của chúng mình.\nĐám cưới này là lời cam kết chân thành, là sự bắt đầu của một chương mới – nơi chúng ta cùng vun đắp tổ ấm, cùng sẻ chia mọi vui buồn và cùng nắm tay nhau đi đến cuối con đường mang tên hạnh phúc.',
   bride: 'CO-DAU',
-  groom: 'CHU-RE',
+  groom: 'CHU-RE-3997',
 
   thanks: 'HIE03510',
 };

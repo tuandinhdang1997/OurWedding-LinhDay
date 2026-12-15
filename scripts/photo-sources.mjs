@@ -25,6 +25,7 @@ export async function photoSources() {
   const rose = await dir('Rose KLinh');
   const amory = await dir('ĐĂNG TUẤN KHÁNH LINH 36 ẢNH AMORY');
   const drive = await dir('tai-nguyen', 'Anh Drive');
+  const official = await dir('tai-nguyen', 'Ảnh Chính thức', 'file');
   const all = async (chapter, d) =>
     (await fs.readdir(d))
       .filter((f) => /\.jpe?g$/i.test(f))
@@ -38,7 +39,7 @@ export async function photoSources() {
       { key: 'PHONG-BI-2', src: path.join(rose, 'HAN00283.jpg'), box: [21, 23, 58, 49] },
       { key: 'GHE-DAI', src: path.join(drive, 'IMG_2719.JPG') },
       { key: 'CO-DAU', src: path.join(drive, 'IMG_2717.JPG'), box: [35, 34.5, 52, 40.8] },
-      { key: 'CHU-RE', src: path.join(amory, 'HIE03104.JPG'), box: [20.5, 13.5, 64, 50.7] },
+      { key: 'CHU-RE-3997', src: path.join(official, 'HIE03997.jpg'), box: [24, 28.5, 50, 39.6] },
     ].map((p) => ({ ...p, chapter: 'khung' })),
   ];
 }
