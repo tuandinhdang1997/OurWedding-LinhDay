@@ -84,10 +84,9 @@ export const wedding = {
     deadline: '',
   },
 
+  /** Một bài thì lặp đi lặp lại; thêm bài thì phát lần lượt. */
   music: [
-    { title: 'A Thousand Years', artist: 'Christina Perri', src: '/music/a-thousand-years.mp3' },
-    { title: 'Beauty and the Beast', artist: 'Ariana Grande & John Legend', src: '/music/beauty-and-the-beast.mp3' },
-    { title: 'So Close', artist: 'Jon McLaughlin — Enchanted', src: '/music/so-close.mp3' },
+    { title: 'I Think They Call This Love', artist: 'Elliot James Reay', src: '/music/i-think-they-call-this-love.mp3' },
   ],
 };
 

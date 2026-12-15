@@ -54,4 +54,4 @@ Khung ảnh trượt và album dùng toàn bộ ảnh trong `../Rose KLinh` (32)
 - `npm run do:assets`: chuyển hình trang trí trong `../tai-nguyen` thành ảnh web.
 - `npm run audio`: nén nhạc (cần `ffmpeg`).
 
-Bố cục và bộ hình trang trí theo mẫu của JMII Wedding; chủ dự án xác nhận đã được họ cho phép dùng. Ba bài hát đều có bản quyền, nên trang được gắn `noindex` và chỉ nên gửi link cho khách mời.
+Bố cục và bộ hình trang trí theo mẫu của JMII Wedding; chủ dự án xác nhận đã được họ cho phép dùng. Bài hát nền (I Think They Call This Love, Elliot James Reay) có bản quyền, nên trang được gắn `noindex` và chỉ nên gửi link cho khách mời.

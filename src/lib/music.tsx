@@ -27,6 +27,7 @@ export function MusicProvider({ children }: { children: ReactNode }) {
   const [audio] = useState(() => {
     const a = new Audio();
     a.preload = 'none';
+    a.loop = tracks.length === 1; // chỉ một bài: trình duyệt tự lặp lại, không bị ngắt quãng
     return a;
   });
   const [index, setIndex] = useState(0);
