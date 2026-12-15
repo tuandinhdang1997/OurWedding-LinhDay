@@ -289,10 +289,10 @@ html {
 
 /* 4. Where love begins */
 .do-where {
-  height: calc(var(--k) * 309);
+  height: calc(var(--k) * 637); /* đúng tỉ lệ ảnh, hiện trọn không cắt */
 }
 .do-where-sh {
-  background: linear-gradient(rgb(255 250 244 / 0.45), transparent 60%);
+  background: linear-gradient(rgb(255 250 244 / 0.45), transparent 30%);
 }
 .do-where h2 {
   position: absolute;

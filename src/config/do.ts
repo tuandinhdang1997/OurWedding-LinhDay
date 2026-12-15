@@ -8,7 +8,7 @@
 export const red = {
   strip: ['PHONG-BI-1', 'PHONG-BI-2'],
   hero: { photo: 'HAN00871' },
-  where: { wide: 'HAN00707' },
+  where: { photo: 'HAN00707' },
 
   /** Lịch trong ngày cưới. Giờ để trống '' thì trên trang thật chỉ hiện tên mục. */
   timeline: [
