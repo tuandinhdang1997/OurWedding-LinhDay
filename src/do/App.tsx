@@ -201,7 +201,7 @@ export function App() {
 
         {/* 4 — Where love begins */}
         <section className="sec do-where">
-          <Img k={red.where.wide} wide={red.where.wide} always sizes="(min-width: 900px) 420px, 100vw" className="fill" />
+          <Img k={red.where.wide} wide={red.where.wide} always sizes="(min-width: 900px) 420px, 100vw" className="fill" position="0% 50%" />
           <div className="fill do-where-sh" />
           <h2>
             <span className="de a right">Where</span>

@@ -1240,6 +1240,7 @@ mark {
 .al-g {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
+  grid-auto-flow: dense; /* ảnh nhỏ lấp vào chỗ trống cạnh ảnh lớn */
   gap: calc(var(--u) * 0.6);
   margin: calc(var(--u) * 1.4) 0 calc(var(--u) * 1.6);
 }
@@ -2035,19 +2036,28 @@ mark {
   .al h2 {
     font-size: calc(var(--u) * 11);
   }
+  .al-in {
+    container-type: inline-size;
+  }
   .al-g {
     grid-template-columns: repeat(6, 1fr);
-    grid-auto-flow: dense;
+    grid-auto-rows: calc((100cqw - var(--u) * 6) / 4); /* ô nhỏ tỉ lệ 2:3; cố định để hàng toàn ảnh lớn không bị xẹp */
     gap: calc(var(--u) * 1.2);
     margin: calc(var(--u) * 3) 0;
   }
   .al-g button,
-  .al-g .half {
-    grid-column: span 1;
-    aspect-ratio: 2 / 3;
-  }
+  .al-g .half,
   .al-g .big,
   .al-g .big.r {
+    grid-column: span 1;
+    grid-row: span 1;
+    aspect-ratio: 2 / 3;
+  }
+  .al-g .ls.ls.ls {
+    grid-column: span 2; /* ảnh ngang */
+    aspect-ratio: auto;
+  }
+  .al-g .xl.xl.xl {
     grid-column: span 2;
     grid-row: span 2;
     aspect-ratio: auto;

@@ -47,7 +47,9 @@ Code của Google Apps Script: [`docs/apps-script.gs`](docs/apps-script.gs).
 
 Ảnh và nhạc gốc nằm ở thư mục cha và chỉ được đọc, không bị sửa.
 
-- `npm run images`: tạo lại ảnh web từ ảnh gốc.
+Ảnh trên trang lấy từ `../tai-nguyen/Ảnh Chính thức`, riêng hai ảnh trong phong bì đầu trang lấy từ `../Rose KLinh` (HAN00871, HAN00707). Danh sách nằm ở `scripts/photo-sources.mjs`; ảnh cắt từ trang album in nằm ở `scripts/album-crops.json`.
+
+- `npm run images`: tạo lại ảnh web và `src/data/photos.json`. Ảnh đã tạo thì bỏ qua; đổi vị trí cắt thì thêm `-- --force`.
 - `npm run images:wide`: cắt lại ảnh ngang theo `src/data/wide.json`.
 - `npm run do:assets`: chuyển hình trang trí trong `../tai-nguyen` thành ảnh web.
 - `npm run audio`: nén nhạc (cần `ffmpeg`).

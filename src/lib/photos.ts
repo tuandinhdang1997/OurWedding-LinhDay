@@ -1,11 +1,10 @@
 import data from '../data/photos.json';
 
-export type Chapter = 'rose' | 'amory';
+export type Chapter = 'chinh' | 'album' | 'khung';
 export type Photo = {
   id: string;
   original: string;
   chapter: Chapter;
-  index: number;
   width: number;
   height: number;
   lqip: string;
@@ -21,7 +20,8 @@ export function photo(key: string): Photo {
   return p;
 }
 
-export const chapterPhotos = (c: Chapter) => photos.filter((p) => p.chapter === c);
+/** Ảnh hiện trong album: bộ chính thức. Ảnh 'khung' chỉ dùng trong các khung nhỏ trên trang. */
+export const albumPhotos = photos.filter((p) => p.chapter !== 'khung');
 
 const WIDTHS = [480, 960, 1600];
 const BASE = import.meta.env.BASE_URL;

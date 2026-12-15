@@ -6,7 +6,6 @@
 //    (khi chạy `npm run dev` các ô này được tô vàng cho dễ thấy).
 //  • Ngày giờ ghi theo giờ Việt Nam, dạng "2026-12-20T10:00:00+07:00".
 //    Ngày âm lịch và thứ trong tuần được tính tự động, không cần gõ.
-//  • Ảnh tham chiếu theo tên file gốc (ví dụ "HAN00791", "HIE02424").
 // =============================================================================
 
 export type WeddingEvent = {
@@ -43,13 +42,11 @@ export const wedding = {
       name: 'Đăng Tuấn',
       fullName: 'Đinh Đăng Tuấn',
       title: '', // không dùng — để trống thì không hiện
-      photo: 'HAN00791',
     },
     bride: {
       name: 'Khánh Linh',
       fullName: 'Nguyễn Thị Khánh Linh',
       title: '', // không dùng — để trống thì không hiện
-      photo: 'HAN00205',
     },
     short: 'Linh & Tuấn',
   },
