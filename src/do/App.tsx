@@ -3,6 +3,7 @@ import { red } from '../config/do';
 import { hasGifts, mainEvent, wedding } from '../config/wedding';
 import { vnDate } from '../lib/dates';
 import { useMusic } from '../lib/music';
+import { albumPhotos } from '../lib/photos';
 import { Album } from '../vow/Album';
 import { GiftBox } from '../vow/GiftBox';
 import { readGuest } from '../vow/guest';
@@ -10,6 +11,12 @@ import { LinkMaker } from '../vow/LinkMaker';
 import { MusicButton } from '../vow/parts';
 import { Img, Missing, useReveal } from '../vow/ui';
 import { Art, Count, Form, Petals, Slider, Wishes, artUrl, at, k } from './parts';
+
+/** Khung ảnh trượt: toàn bộ ảnh Rose và Amory, xen kẽ hai bộ. */
+const GALLERY = (() => {
+  const [rose, amory] = ['rose', 'amory'].map((c) => albumPhotos.filter((p) => p.chapter === c).map((p) => p.original));
+  return amory.flatMap((k, i) => (rose[i] ? [rose[i], k] : [k]));
+})();
 
 const DAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
 const wait = (s: number) => ({ transitionDelay: `${s}s` });
@@ -201,7 +208,7 @@ export function App() {
 
         {/* 4 — Where love begins */}
         <section className="sec do-where">
-          <Img k={red.where.wide} wide={red.where.wide} always sizes="(min-width: 900px) 420px, 100vw" className="fill" position="0% 50%" />
+          <Img k={red.where.wide} wide={red.where.wide} always sizes="(min-width: 900px) 420px, 100vw" className="fill" />
           <div className="fill do-where-sh" />
           <h2>
             <span className="de a right">Where</span>
@@ -308,7 +315,7 @@ export function App() {
 
         {/* 7 — Album */}
         <section className="sec do-gal">
-          <Slider keys={red.gallery} onOpen={() => show('album')} />
+          <Slider keys={GALLERY} onOpen={() => show('album')} />
         </section>
 
         {/* 8 — Xác nhận */}
@@ -325,7 +332,7 @@ export function App() {
             <div className="e a pull" style={at(29, 129, 366, 272)}>
               <Art n="card-photo" style={{ inset: 0, width: '100%' }} />
               <Img k={red.thanks} wide={red.thanks} always sizes="(min-width: 900px) 350px, 90vw" className="e do-bw" position="50% 80%" style={at(10, 6, 345, 248)} />
-              <p className="e c ec" style={{ top: k(144), fontSize: k(27), color: '#fff' }}>
+              <p className="e c ec" style={{ top: k(144), fontSize: k(27), color: '#fff', textShadow: '0 0 12px rgb(0 0 0 / 0.75), 0 1px 3px rgb(0 0 0 / 0.6)' }}>
                 Thank you!
               </p>
             </div>

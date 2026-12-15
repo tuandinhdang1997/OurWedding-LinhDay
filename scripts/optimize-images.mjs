@@ -22,7 +22,7 @@ async function processOne(p, id) {
   }
   await fs.mkdir(dir, { recursive: true });
   // Giải mã ảnh gốc một lần, thu về 1600px (raw, không nén lại) rồi tạo các bản nhỏ hơn.
-  const { data, info } = await open(sharp, p).resize({ width: 1600, withoutEnlargement: true }).raw().toBuffer({ resolveWithObject: true });
+  const { data, info } = await (await open(sharp, p)).resize({ width: 1600, withoutEnlargement: true }).raw().toBuffer({ resolveWithObject: true });
   const input = () => sharp(data, { raw: { width: info.width, height: info.height, channels: info.channels } });
   for (const w of WIDTHS) {
     im = w >= info.width ? input() : input().resize({ width: w });
@@ -52,7 +52,7 @@ await Promise.all(
 await fs.writeFile(path.join(APP, 'src', 'data', 'photos.json'), JSON.stringify(photos, null, 1));
 
 // Ảnh xem trước khi chia sẻ link (Zalo, Messenger, Facebook): 3 ảnh dọc ghép ngang, 1200×630.
-const OG = ['A08', 'HIE02424', 'A24'];
+const OG = ['HAN00422', 'HIE02424', 'HAN09669'];
 const gutter = 6;
 const panelW = (1200 - gutter * 4) / 3;
 const panels = await Promise.all(

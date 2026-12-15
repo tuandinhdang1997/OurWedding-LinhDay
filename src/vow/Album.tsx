@@ -5,8 +5,10 @@ import { Close, Img, Overlay } from './ui';
 // Xếp như các trang album: 1 ảnh lớn + 2 ảnh nhỏ, rồi 2 ảnh bằng nhau, rồi đảo bên.
 // Điện thoại: lặp theo PATTERN. Kín hàng cuối khi số ảnh chia 10 dư 0, 3, 5 hoặc 8.
 const PATTERN = ['big', '', '', 'half', 'half', 'big r', '', '', 'half', 'half'];
-// Máy tính: lưới 6 cột, các ảnh này to gấp đôi. Số ảnh to phải chẵn thì 58 ảnh mới xếp kín.
-const BIG = new Set(['HIE02342', 'HIE02699', 'HIE03104', 'HIE03355', 'HIE03729', 'HIE03917', 'PHONG-2', 'A05', 'A08', 'A10', 'A15', 'A20']);
+// Máy tính: lưới 6 cột. BIG to gấp đôi, WIDE nằm ngang hai ô. Bộ này xếp 68 ảnh kín 18 hàng;
+// thêm bớt ảnh thì tổng số ô (BIG 4 ô, WIDE 2 ô, còn lại 1 ô) phải chia hết cho 6.
+const BIG = new Set(['HAN00046', 'HAN00205', 'HAN00422', 'HAN00568', 'HAN00707', 'HAN00871', 'HAN09538', 'HIE02342', 'HIE02686', 'HIE03025', 'HIE03109', 'HIE03355', 'HIE03751']);
+const WIDE = 'HIE02963';
 
 function Lightbox({ i, set, onClose }: { i: number; set: (i: number) => void; onClose: () => void }) {
   const x0 = useRef<number | null>(null);
@@ -59,8 +61,8 @@ export function Album({ onClose }: { onClose: () => void }) {
           <h2 className="s1">Our album</h2>
           <div className="al-g">
             {photos.map((p, i) => (
-              <button key={p.id} type="button" className={`${PATTERN[i % PATTERN.length]}${BIG.has(p.original) ? ' xl' : ''}${p.width > p.height ? ' ls' : ''}`} onClick={() => setAt(i)} aria-label={`Phóng to: ${p.alt}`}>
-                <Img k={p.original} sizes="(min-width: 900px) 34vw, 66vw" position="50% 45%" />
+              <button key={p.id} type="button" className={`${PATTERN[i % PATTERN.length]}${BIG.has(p.original) ? ' xl' : ''}${p.original === WIDE ? ' ls' : ''}`} onClick={() => setAt(i)} aria-label={`Phóng to: ${p.alt}`}>
+                <Img k={p.original} sizes="(min-width: 900px) 34vw, 66vw" position={p.original === WIDE ? '50% 94%' : '50% 45%'} />
               </button>
             ))}
           </div>

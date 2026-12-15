@@ -16,7 +16,7 @@ const all = await photoSources();
 for (const [key, top] of Object.entries(crops)) {
   const p = all.find((x) => x.key === key);
   if (!p) throw new Error(`Không tìm thấy ảnh gốc ${key}`);
-  const { data, info } = await open(sharp, p).raw().toBuffer({ resolveWithObject: true });
+  const { data, info } = await (await open(sharp, p)).raw().toBuffer({ resolveWithObject: true });
   const raw = { width: info.width, height: info.height, channels: info.channels };
   const height = Math.round(info.width / RATIO);
   const y = Math.min(info.height - height, Math.round((info.height * top) / 100));

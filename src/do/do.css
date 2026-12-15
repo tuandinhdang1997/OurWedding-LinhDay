@@ -292,12 +292,12 @@ html {
   height: calc(var(--k) * 309);
 }
 .do-where-sh {
-  background: linear-gradient(rgb(20 14 10 / 0.7), transparent 62%);
+  background: linear-gradient(rgb(255 250 244 / 0.45), transparent 60%);
 }
 .do-where h2 {
   position: absolute;
   inset: calc(var(--k) * 33) 0 auto;
-  color: #fff;
+  color: var(--wine); /* ảnh nền sáng nên chữ đỏ rượu; ảnh tối thì đổi lại #fff */
 }
 .do-where h2 span {
   display: block;
@@ -640,7 +640,7 @@ html {
   height: calc(var(--k) * 517);
 }
 .do-bw img {
-  filter: brightness(0.62) grayscale(1);
+  filter: brightness(0.88) grayscale(1);
 }
 /* Chân trang */
 .do-foot {

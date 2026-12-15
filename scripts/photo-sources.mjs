@@ -1,9 +1,8 @@
 // Danh sách ảnh gốc của thiệp nhà gái. File gốc chỉ được ĐỌC, không bao giờ bị sửa.
-//  • chinh: ../tai-nguyen/Ảnh Chính thức/file (dùng nguyên ảnh)
-//  • album: ../tai-nguyen/Ảnh Chính thức/IN CD KHANH LINH. Trang album ghép nhiều ảnh kèm chữ nhỏ,
-//           nên cắt riêng từng ảnh theo album-crops.json: box = [trái, trên, rộng, cao] tính bằng px.
-//  • khung: ảnh cắt gần hơn cho rõ mặt, chỉ dùng trong khung nhỏ, không hiện trong album:
-//           hai ảnh Rose ở phong bì đầu trang và ảnh chú rể ở phần Our story (cắt từ A02).
+//  • rose:  ../Rose KLinh, toàn bộ
+//  • amory: ../ĐĂNG TUẤN KHÁNH LINH 36 ẢNH AMORY, toàn bộ
+//  • khung: ảnh cho các khung riêng trên trang, không hiện trong album. box = [trái, trên, rộng, cao]
+//           tính bằng % ảnh gốc, dùng để cắt gần lại cho rõ mặt trong khung nhỏ.
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -22,27 +21,35 @@ async function dir(...names) {
   return at;
 }
 
-const OFFICIAL = ['tai-nguyen', 'Ảnh Chính thức'];
-const PRINTS = { 'BAN-1': 'anh ban (1).jpg', 'BAN-2': 'anh ban (2).jpg', 'PHONG-1': 'anh phong (1).jpg', 'PHONG-2': 'anh phong (2).jpg' };
-const ROSE = { HAN00871: [1135, 1390, 2860, 3657], HAN00707: [1000, 1660, 3013, 3853] };
-
 export async function photoSources() {
-  const single = await dir(...OFFICIAL, 'file');
-  const book = await dir(...OFFICIAL, 'IN CD KHANH LINH');
   const rose = await dir('Rose KLinh');
-  const crops = JSON.parse(await fs.readFile(path.join(APP, 'scripts', 'album-crops.json'), 'utf8'));
-  const files = (await fs.readdir(single)).filter((f) => /\.jpe?g$/i.test(f)).sort();
+  const amory = await dir('ĐĂNG TUẤN KHÁNH LINH 36 ẢNH AMORY');
+  const drive = await dir('tai-nguyen', 'Anh Drive');
+  const all = async (chapter, d) =>
+    (await fs.readdir(d))
+      .filter((f) => /\.jpe?g$/i.test(f))
+      .sort()
+      .map((f) => ({ key: f.replace(/\.[^.]+$/, '').toUpperCase(), chapter, src: path.join(d, f) }));
   return [
-    ...files.map((f) => ({ key: f.replace(/\.[^.]+$/, '').toUpperCase(), chapter: 'chinh', src: path.join(single, f) })),
-    ...Object.entries(PRINTS).map(([key, f]) => ({ key, chapter: 'album', src: path.join(book, f) })),
-    ...crops.map((c) => ({ key: c.key, chapter: 'album', src: path.join(book, c.file), box: c.box })),
-    ...Object.entries(ROSE).map(([key, box]) => ({ key, chapter: 'khung', src: path.join(rose, `${key}.jpg`), box })),
-    { key: 'CHU-RE', chapter: 'khung', src: path.join(book, '001-002.jpg'), box: [2717, 250, 721, 855] },
+    ...(await all('rose', rose)),
+    ...(await all('amory', amory)),
+    ...[
+      { key: 'PHONG-BI-1', src: path.join(rose, 'HAN00256.jpg'), box: [24, 20, 60, 50.6] },
+      { key: 'PHONG-BI-2', src: path.join(rose, 'HAN00283.jpg'), box: [21, 23, 58, 49] },
+      { key: 'GHE-DAI', src: path.join(drive, 'IMG_2719.JPG') },
+      { key: 'CO-DAU', src: path.join(drive, 'IMG_2717.JPG'), box: [35, 34.5, 52, 40.8] },
+      { key: 'CHU-RE', src: path.join(amory, 'HIE03104.JPG'), box: [20.5, 13.5, 64, 50.7] },
+    ].map((p) => ({ ...p, chapter: 'khung' })),
   ];
 }
 
 /** Mở ảnh gốc đã xoay đúng chiều và cắt theo box (nếu có), màu sRGB. */
-export const open = (sharp, p) => {
-  const im = sharp(p.src, { limitInputPixels: false }).rotate();
-  return (p.box ? im.extract({ left: p.box[0], top: p.box[1], width: p.box[2], height: p.box[3] }) : im).toColourspace('srgb');
-};
+export async function open(sharp, p) {
+  const im = sharp(p.src, { limitInputPixels: false });
+  if (!p.box) return im.rotate().toColourspace('srgb');
+  const m = await im.metadata();
+  const [w, h] = (m.orientation ?? 1) >= 5 ? [m.height, m.width] : [m.width, m.height];
+  const [x, y, bw, bh] = p.box;
+  const px = (v, n) => Math.round((v * n) / 100);
+  return im.rotate().extract({ left: px(x, w), top: px(y, h), width: px(bw, w), height: px(bh, h) }).toColourspace('srgb');
+}
