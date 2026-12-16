@@ -1330,7 +1330,10 @@ mark {
   margin-top: calc(var(--u) * -4);
   font-size: calc(var(--u) * 4.4);
   line-height: 1;
-  text-shadow: 0 0 var(--u) #000;
+  text-shadow:
+    0 0 2px rgb(0 0 0 / 0.9),
+    0 0 calc(var(--u) * 0.6) rgb(0 0 0 / 0.8),
+    0 0 calc(var(--u) * 1.4) #000; /* trang album có nền trắng: mũi tên trắng vẫn phải rõ */
 }
 .lb-n.p {
   left: 0;
@@ -2130,7 +2133,7 @@ mark {
     height: calc(var(--u) * 5.2);
   }
   .lb-im {
-    inset: calc(var(--u) * 2) calc(var(--u) * 9);
+    inset: calc(var(--u) * 2) calc(var(--u) * 9) calc(var(--u) * 5.4); /* chừa chỗ cho số trang ở dưới */
   }
   .lb-n {
     width: calc(var(--u) * 9);
