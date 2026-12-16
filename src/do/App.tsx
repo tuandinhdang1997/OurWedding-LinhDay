@@ -12,10 +12,10 @@ import { MusicButton } from '../vow/parts';
 import { Img, Missing, useReveal } from '../vow/ui';
 import { Art, Count, Form, Petals, Slider, Wishes, artUrl, at, k } from './parts';
 
-/** Khung ảnh trượt: toàn bộ ảnh Rose và Amory, xen kẽ hai bộ. */
+/** Khung ảnh trượt: toàn bộ ảnh Rose và ảnh cung điện, xen kẽ hai bộ. */
 const GALLERY = (() => {
-  const [rose, amory] = ['rose', 'amory'].map((c) => albumPhotos.filter((p) => p.chapter === c).map((p) => p.original));
-  return amory.flatMap((k, i) => (rose[i] ? [rose[i], k] : [k]));
+  const [rose, palace] = ['rose', 'cung-dien'].map((c) => albumPhotos.filter((p) => p.chapter === c).map((p) => p.original));
+  return palace.flatMap((k, i) => (rose[i] ? [rose[i], k] : [k]));
 })();
 
 const DAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];

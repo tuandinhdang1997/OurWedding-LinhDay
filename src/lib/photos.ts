@@ -1,6 +1,6 @@
 import data from '../data/photos.json';
 
-export type Chapter = 'rose' | 'amory' | 'khung';
+export type Chapter = 'rose' | 'cung-dien' | 'khung';
 export type Photo = {
   id: string;
   original: string;
@@ -20,7 +20,7 @@ export function photo(key: string): Photo {
   return p;
 }
 
-/** Ảnh hiện trong album: toàn bộ Rose và Amory. Ảnh 'khung' chỉ dùng trong các khung riêng trên trang. */
+/** Ảnh hiện trong album: toàn bộ ảnh Rose và ảnh cung điện. Ảnh 'khung' chỉ dùng trong các khung riêng trên trang. */
 export const albumPhotos = photos.filter((p) => p.chapter !== 'khung');
 
 const WIDTHS = [480, 960, 1600];

@@ -1,7 +1,7 @@
 // =============================================================================
 //  LỊCH TRONG NGÀY, ẢNH VÀ LỜI OUR STORY CỦA THIỆP NHÀ GÁI
 //  Tên, bố mẹ, ngày giờ, địa điểm, tài khoản, nhạc: sửa trong wedding.ts.
-//  Ảnh tham chiếu theo tên file gốc (bộ Rose và Amory) hoặc tên khung trong scripts/photo-sources.mjs.
+//  Ảnh tham chiếu theo tên file gốc (HAN…: bộ Rose, HIE…: ảnh cung điện) hoặc tên khung trong scripts/photo-sources.mjs.
 //  Ảnh "wide" (khung nằm ngang) phải có trong src/data/wide.json.
 // =============================================================================
 
