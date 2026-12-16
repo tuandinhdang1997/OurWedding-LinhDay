@@ -36,6 +36,4 @@ export function readGuest(): string | null {
   return m ? decodeGuest(m[1]) : null;
 }
 
-// Zalo và Messenger bỏ qua phần sau dấu # và lưu ảnh xem trước theo địa chỉ còn lại. Đuôi ?moi làm thành
-// địa chỉ mới, để link mời không dính ảnh xem trước cũ họ đã lưu cho link chính.
-export const guestLink = (name: string) => `${location.origin}${location.pathname}?moi#k-${encodeGuest(name)}`;
+export const guestLink = (name: string) => `${location.origin}${location.pathname}#k-${encodeGuest(name)}`;

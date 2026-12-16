@@ -1,6 +1,8 @@
 # Thiệp cưới nhà gái — Khánh Linh & Đăng Tuấn
 
-Trang đang chạy: https://tuandinhdang1997.github.io/our-wedding-linh-day/
+Trang đang chạy: https://tuandinhdang1997.github.io/OurWedding-LinhDay/
+
+Trước đây trang nằm ở repo `our-wedding-linh-day` (remote `cu`); link cũ vẫn mở được nhưng không được cập nhật nữa.
 
 Thiệp nhà trai là dự án riêng, nằm ở thư mục `../wedding-app` và repo `our-wedding`. Sửa bên này không ảnh hưởng bên kia.
 
@@ -37,7 +39,7 @@ Khoảng 1 phút sau trang sẽ cập nhật.
 
 Khách mở link sẽ thấy phong bì đóng ghi tên mình (không có tên thì ghi "Quý khách"), chạm vào để mở thiệp và nhạc bắt đầu phát. Phần này nằm ở `src/do/Cover.tsx`; muốn bỏ thì đặt `cover: false` trong `src/config/do.ts`.
 
-Mở https://tuandinhdang1997.github.io/our-wedding-linh-day/#tao-link, dán danh sách tên (mỗi người một dòng) rồi sao chép link riêng của từng khách. Thêm `?to=Anh+Nam` vào cuối link cũng được.
+Mở https://tuandinhdang1997.github.io/OurWedding-LinhDay/#tao-link, dán danh sách tên (mỗi người một dòng) rồi sao chép link riêng của từng khách. Thêm `?to=Anh+Nam` vào cuối link cũng được.
 
 ## 5. Xác nhận tham dự
 
