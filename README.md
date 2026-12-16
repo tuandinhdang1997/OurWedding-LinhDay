@@ -47,7 +47,7 @@ Code của Google Apps Script: [`docs/apps-script.gs`](docs/apps-script.gs).
 
 Ảnh và nhạc gốc nằm ở thư mục cha và chỉ được đọc, không bị sửa.
 
-Khung ảnh trượt và album dùng 32 ảnh trong `../Rose KLinh` và 36 ảnh cung điện. Ảnh cung điện lấy từ `../tai-nguyen/Ảnh Chính thức/file` (28 ảnh); ảnh nào không có ở đó thì lấy từ `../ĐĂNG TUẤN KHÁNH LINH 36 ẢNH AMORY` (8 ảnh). Ảnh ở các khung riêng (phong bì, Our story…) chọn trong `src/config/do.ts`; vị trí cắt gần nằm ở `scripts/photo-sources.mjs`. Hai ảnh tải từ Google Drive lưu ở `../tai-nguyen/Anh Drive`.
+Khung ảnh trượt và album dùng 32 ảnh trong `../Rose KLinh` và 28 ảnh cung điện trong `../tai-nguyen/Ảnh Chính thức/file`. Ảnh ở các khung riêng (phong bì, Our story…) chọn trong `src/config/do.ts`; vị trí cắt gần nằm ở `scripts/photo-sources.mjs`. Hai ảnh tải từ Google Drive lưu ở `../tai-nguyen/Anh Drive`.
 
 - `npm run images`: tạo lại ảnh web và `src/data/photos.json`. Ảnh đã tạo thì bỏ qua; đổi vị trí cắt thì thêm `-- --force`.
 - `npm run images:wide`: cắt lại ảnh ngang theo `src/data/wide.json`.

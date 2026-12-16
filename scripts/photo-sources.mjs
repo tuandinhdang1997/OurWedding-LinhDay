@@ -1,7 +1,6 @@
 // Danh sách ảnh gốc của thiệp nhà gái. File gốc chỉ được ĐỌC, không bao giờ bị sửa.
 //  • rose:  ../Rose KLinh, toàn bộ
-//  • cung-dien: ảnh chụp ở cung điện (HIE…). Lấy từ ../tai-nguyen/Ảnh Chính thức/file; chỉ ảnh nào không có
-//           ở đó mới lấy từ ../ĐĂNG TUẤN KHÁNH LINH 36 ẢNH AMORY. Thêm file vào thư mục chính thức là tự được ưu tiên.
+//  • cung-dien: ../tai-nguyen/Ảnh Chính thức/file, toàn bộ (ảnh HIE…, chụp ở cung điện)
 //  • khung: ảnh cho các khung riêng trên trang, không hiện trong album. box = [trái, trên, rộng, cao]
 //           tính bằng % ảnh gốc, dùng để cắt gần lại cho rõ mặt trong khung nhỏ.
 import fs from 'node:fs/promises';
@@ -24,7 +23,6 @@ async function dir(...names) {
 
 export async function photoSources() {
   const rose = await dir('Rose KLinh');
-  const amory = await dir('ĐĂNG TUẤN KHÁNH LINH 36 ẢNH AMORY');
   const drive = await dir('tai-nguyen', 'Anh Drive');
   const official = await dir('tai-nguyen', 'Ảnh Chính thức', 'file');
   const all = async (chapter, d) =>
@@ -32,11 +30,9 @@ export async function photoSources() {
       .filter((f) => /\.jpe?g$/i.test(f))
       .sort()
       .map((f) => ({ key: f.replace(/\.[^.]+$/, '').toUpperCase(), chapter, src: path.join(d, f) }));
-  const palace = new Map((await all('cung-dien', amory)).map((p) => [p.key, p]));
-  for (const p of await all('cung-dien', official)) palace.set(p.key, p);
   return [
     ...(await all('rose', rose)),
-    ...[...palace.values()].sort((a, b) => a.key.localeCompare(b.key)),
+    ...(await all('cung-dien', official)),
     ...[
       { key: 'PHONG-BI-1', src: path.join(rose, 'HAN00256.jpg'), box: [24, 20, 60, 50.6] },
       { key: 'PHONG-BI-2', src: path.join(rose, 'HAN00283.jpg'), box: [21, 23, 58, 49] },

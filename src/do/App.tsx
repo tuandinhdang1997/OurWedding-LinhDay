@@ -15,7 +15,7 @@ import { Art, Count, Form, Petals, Slider, Wishes, artUrl, at, k } from './parts
 /** Khung ảnh trượt: toàn bộ ảnh Rose và ảnh cung điện, xen kẽ hai bộ. */
 const GALLERY = (() => {
   const [rose, palace] = ['rose', 'cung-dien'].map((c) => albumPhotos.filter((p) => p.chapter === c).map((p) => p.original));
-  return palace.flatMap((k, i) => (rose[i] ? [rose[i], k] : [k]));
+  return rose.flatMap((k, i) => (palace[i] ? [k, palace[i]] : [k])); // Rose nhiều ảnh hơn nên duyệt theo Rose
 })();
 
 const DAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];

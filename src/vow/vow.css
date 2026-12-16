@@ -2053,10 +2053,6 @@ mark {
     grid-row: span 1;
     aspect-ratio: 2 / 3;
   }
-  .al-g .ls.ls.ls {
-    grid-column: span 2; /* ảnh ngang */
-    aspect-ratio: auto;
-  }
   .al-g .xl.xl.xl {
     grid-column: span 2;
     grid-row: span 2;

@@ -293,7 +293,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBadMZPZJZaHKyzArp58pCUsAAD+NFOI2xRufDC0ZedrFwqZPu97Ie150J+/QP+5atG74SavX6swJaKvH/FFgOYb7MgBZWHt5TMoZoEiuB1IzueKVMbaZO7vUHNnvzjssNi0smKFpdMZqeCrS7iMFKRJwUq35w+AAA==",
+  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBdgMZFZWyokF7B0syNs9nTRJAAA/jRTfQu+HF0wM9CwDmPoNLsmCKzZen+rcFWTzEUfSc9TRiT1yUQzzC63mKFlBcWJRilWRGSlUquS8OpGGKuBDHOJVMGGVRfnQ1JPe1baZRJQyQitPRAB3q6LUZvn4pNsoAA=",
   "alt": "Cô dâu và chú rể đứng bên cửa vòm, tà voan ren trải dài trên sàn gạch hoa"
  },
  {
@@ -302,7 +302,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwC7ISAgtxVZMJACIYeE2aTlfUwgAP7vDR6et1+cf5KJj09MNaEYaUxbK7b6VDjok7XHNHhE+ULLKJcXtQq7PXTfkZ85FK5MmpgQd/2PmW/Swc7hw1Zp/lrFNadmoV93SM0SL9pcVlavN57smdv/vNEikFneVEHlJTisMidHwPtKGpjqSntLoU8CeiK3HZ7xd824Z0AAAA==",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwC7ISACryYRrzgAWqErETvQTcAA/u8NHp6ZWxmvEIhB6CKl6J9jPZXb5lJT6nTTdgXdn+ZcdXVhVpwqYjVQCXC0Vg03xaSDv8qf+zRrvnLp3rtDo+F6XeIMezvZeQap3DHN1UPFByanF9gvT/7LqAA0qqhTfXZGP87z1is3mCGT0OVXImpBeqEQeaAPjWkrvKsT8jh8QiAA",
   "alt": "Chú rể nắm tay cô dâu dưới khung cửa vòm sắt hoa lớn ngập nắng"
  },
  {
@@ -311,7 +311,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCsISAgtxbsWOOnunkFXlF8AAD+8TVTkuXrAvSc/zyh16tFqrAVhuiBCjHVQNvOZ/8rXzwvUubD8CdXf7qFSHEPqud/iF0UuInC4mA427EMOC1idJYaGeBzo1uOqp/L/l3ba9A8l/Wip/XJeaL9HokBq1kWfAznPEX+JOZprfBCn7wOZEawSEarN2WmlAAAAA==",
+  "lqip": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCsAYvqtSWzpU5rRKcmCAD+7wRHqMjyq6L3SenZy0HAvc6rIwEq6Kur5hdwks3bBibBVYZFXUWpT7FAb1j957aAnuSA8lry6KLZR9e6/wV8y/7/ZJdEydJIR+CWH9tPpg/rj8ng2n8fXxgRX/91OKwrpNQNh9CyXgMiqXoXGqiT8WfFESTX6COGAAAA",
   "alt": "Cô dâu và chú rể nắm tay nhau hướng về khung cửa vòm ngập nắng"
  },
  {
@@ -320,17 +320,8 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUGVsh35Pnh/+9ajbLNIAAP7EZYeC9Le4z4oCO/IPpvVFTHsunMUEuiBPNmgK32CCceBzRt77YpL9n2IFd59alrtn3n0WoN6i4+9A9AjSVehmh2V4qxgr+eCqJ8dJlOemL6OGoeaTis4Z0E1F6805sShex/DfnsAA",
+  "lqip": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABLYhIhZXR/73FoAP7Fx9iu0so9tf5kZrNdrT4GjoSt2rbZ+mNJflikuNMzo0oxwOv3435oTE7K1bRLB9tQ48LfttFyZMbnYWUHN6VaVOPqqIukqlMqqyOL6V/N4JedMZldj7gmd25ggVZRqwheQwOhM/QjKmgA",
   "alt": "Cô dâu nhắm mắt tựa vào vai chú rể, voan ren phủ trên tóc"
- },
- {
-  "id": "hie02664",
-  "original": "HIE02664",
-  "chapter": "cung-dien",
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBYkqAAZHt9Hu3B+6DAA+g/db21iP2kBGapxikXEJnLaLo05wqgq/d2F/puujSEy/kPHHMii3zEZi+33QwGcFiaYQeB/bw4pgoJi7PsWGc3tMboOTSxTN4kO09xK2hgUwOZdNPXEkKyH5RRDRdJh6bAAAA==",
-  "alt": "Cô dâu khẽ chạm má chú rể, hai người nhìn nhau dưới tấm voan ren"
  },
  {
   "id": "hie02686",
@@ -338,7 +329,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC+SYwmnO1x0ICfw4DLWi+wAP2p4q6BCNlxbDRP2VMEysUAOW4L9+9whM9/UzCUBX+QX2RFCg19lS9GsGfzZeTX/vcqTFHclabZhhYmzVnPB9o18/3mSLrEZdjpAtrKXFQDZg++d4EwA38o76ybYdE76e/d6AGh7rAXWI4sftOKH26/6pvrdXtDZDlp+Z470Ve9ziP5Af4LegAAAA==",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC+SdwLfcSbAcLAM3/Rr8JnxAAA/kWTj6/JMexDMMSzNkGjsGpHzJsP5qafNIdr2dBYjjJA4Wo6lzfK+RcXpXgRyIk3fSoezcP9uEVGYI5fg2rD8TSE/U87yARuhxlXMQFvy4pTnlXQnvS2TZYQe/Exk/jM53HZa0LdI5vlTGOcgL/Vt/IBsZthjlCnjtczAwjY4hDhAAAA",
   "alt": "Cô dâu và chú rể tựa trán vào nhau trước khung cửa sắt hoa"
  },
  {
@@ -347,26 +338,8 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBbZMYdb++gm4dXQeFTudhIzwAD+8tkYTnd6EiundVDkk6KLUcg5eTOAKqBd0UoeURGIj6lBVmxde1sjp5Ddr6YQ7weqYTkkIhqMqPclaPz7B6+2+vwKatq0yLHZ+px1rM+5cgBJJikRJn32GeJ/mMLUEL+WoAA=",
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBbZMYnZLFzQVrW7mgQDpqZUBAAA/vLdMV1FssYmolurRXTk0bnpRwjRomiyWXhz5ob7qpHlBHBTEYH8aEmeBdSG7X0wh3h7RHXyKLbo6arHcEvaqLxzA8uqmymtOuZWGWVmLKXxQ+3FmtBx1RqKfHuifDzFnR6i0rIQAAA=",
   "alt": "Cô dâu vòng tay ôm cổ chú rể, tay đeo nhẫn cưới bên bó hoa trắng"
- },
- {
-  "id": "hie02704",
-  "original": "HIE02704",
-  "chapter": "cung-dien",
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADQAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JYgCdMoAC28zSUS5WL0wA/rv7gQKXkgKQEsJt1ODwV1giMIs2VRFtwBmMW07N5tmqSoWM8S7KDYzDgc1rPOsTlvAkT0ZYEuohM4fn+C+wKj7UQHcgZTR/n/DH/ximfzM1fzvf67mV+DIMYTArn8KmDOntoexg/iUf2NRczi6MpxaNtAnPzEIAAAA=",
-  "alt": "Cô dâu đội voan ren cầm bó hoa trắng trong sảnh vòm"
- },
- {
-  "id": "hie02740",
-  "original": "HIE02740",
-  "chapter": "cung-dien",
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUFHbASFUxvoNtL+P1BV3AAD2QJBvyfgcQmuGl5JbQQPi4pAeOAyaB8F/+7VRUci0bQvAgh8gd/chB3m2jksSGkx4xTjbobftKr3thgkgHzm4yB2KCStUPj7KkZEUTB55Vx8KB8ljHq7kZOXfy4WkXRrIA4IpjM6/ET2q+yQhiEdLPbBEfnlF6YJOAAA=",
-  "alt": "Cô dâu đứng nghiêng bên cửa vòm, tà voan trải dài trong nắng"
  },
  {
   "id": "hie02874",
@@ -374,7 +347,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQDA7f/gOzyES1zU7sx45jgAAP7F32ToGZzxLg/v7j8DB2K67xXKv1UK1p0PtNX6PLFk1AjLhIEt1cFPTneERdwqKVr6ytovYGo+9vkUqB1rjH6p+OpVzNHpvJ4780ec6X+ABFrjDa1mBpd/NLr341rGpUR65ZbJxcTioSNmK4Ep8pFdI7nyAy/7+K79gAA=",
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQDA7f/gO5lxBOPVCzioLZjwAAD+xd+WH81RXcXB8r8Jkd39HJ8v2gKb7aLfouWWyh9DVfuNHAm1cJkY3SLkLianJBoL278JFI0utPJAm811FxSCoRE0jO64tNWctevyTqQBcf1EpXht6PNBPNIP5T/Mg5iK/wHJJRg/qMk98QBdB5fbWYVIKPxoEdhdwqcoQAAA",
   "alt": "Cô dâu và chú rể hôn nhau khi tà voan tung bay sang một bên"
  },
  {
@@ -383,7 +356,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDA3YxsxkXIplgXnMoOazAgs4AA/pasDrbloB/wAK2rlRc97usDLIUlCpb4y5+Uc9Dm4jOioZECYi5l5bJ4OPh7MmmiqV4fDnWj6bYq8ooDjmAI5uSYXw1fmCsKSAwrZgDPnwsj46kTCYFyu5Edj06IkUvN8ry+5R16Z9mMHf1lYTA2DTBAMdCC7yKFTxJOgbb/6AAAAA==",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDA+8B4ABqXtTZtnwc/1+lJOwAA/pdtBKSsZAiF75vNNJnqS2e2rWGfnU5sdqYz+8rfPwLCWKOsI6YzkiqrKjV6+fCzi3OYJYPvvLjk4QyePttgnjHkY38/MtfO7h10q/8W4hVDbNDrykKQeL8ODTFCYUAbdjH0XGz8Regi+f6NoaR+uYxocyARdbEzdyjVAIy+NvJsAAAA",
   "alt": "Tà voan dài tung bay khi cô dâu và chú rể đứng trước khung cửa vòm"
  },
  {
@@ -392,7 +365,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOkEnwXIrU5inffATH2pPB0AP0Aln6363eC8OBZqaVKAQzeqldigVDo7lSQkDGYVJw8vVaRV8TgsPowoo/sA8PQ+1K4yrZGjk/eyRI7rPBjzov9hgso21sDTvJQtIXg0u3pNhZxUawC5fTfheyI9iTL2WMYdNx3ObCIBOAAAA==",
+  "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABwBACdASoQABgAPu1kqU2ppaQiMAgBMB2JQBOkH+QWQrVx5ENyqkw2t4xEIAD9AJaSk0ZZyTQBvBB9/JNYXSPJTyvAoN6l9/tcmqtVarSzxLzX+pGycGod/TjESE6+GOQ5xuFhzqVH6gjr5+st/WHBTb0uSBVtq51qAe53xRnWxz0GgphtKgWfTrlw3WekIFmYOFrgAAA=",
   "alt": "Chú rể nâng tay để cô dâu xoay một vòng trong sảnh vòm"
  },
  {
@@ -401,17 +374,8 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoQABgAPu1Ct1apoqakGAEwHYllAJ0AaF8IFD+gGRxI42L8AAD+/GaoOpDcUaHY8OaC59HEXvbwu25YMUG6VYWFr6tNet7Lu9AqUHQuKZ7h7jOIqfFDQqFluxXE4bwI0GJ5SDM5uqRrnKPX+vjEDydx+sWQDZFeGafiOAAA",
+  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCdAGlgaMJgzHjtxp3jAAD+/iVp1In1IS330OM09xHZ7z3F5r8sPWj3Z2W9PztQUU0/e36YI/bm70qUESaWM3b/zyobV/YwSBq7gKVPhQEUM0lg6JGqMdt5AFMwtD5Qjfx1E2xXpAAZ/OV9kfx39WaAAA==",
   "alt": "Cô dâu nâng má chú rể, hai người kề sát bên nhau"
- },
- {
-  "id": "hie03087",
-  "original": "HIE03087",
-  "chapter": "cung-dien",
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoQABgAPu1kq04ppaQiMAgBMB2JYwCdMoADTpX7Zw4HMFrMAAD+7oGSdvrbqWdBMQdtsoFFNZM/6gkX0iD1YcfpoeB+M9wDN7TNg0wKitQbqEWOzhXu2XcGITq/WKdaxvVY9/T9WBOIX41txngAAA==",
-  "alt": "Chú rể vest tối màu cầm bó hoa lan trắng, nhìn sang bên"
  },
  {
   "id": "hie03104",
@@ -419,17 +383,8 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1qrU8ppiQiMAgBMB2JYwCo9CHguzAeqYTeqRrmgAD+7xIx3STHfkv2tO5DlFU1bVaxAEyb1aa73vRkAbQ+ozwGLLqAoj0y09+zJ28FKUpjl9Fd5+0VgPrHFSxjn5f2SZWGZpgRqcku+kL2ILcT4AAA",
+  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQAwCdASoQABgALrV2u12jqampiYC0SxgE6ZQANT/FRWGq1uZRDuAA/vXfYQWfX87Hmh2+k7kNv2eH6LMhB1JwBzaUE9kGAnYZZ48z+09OozFlcAO88PCwVNwy+VfR+pKnP5PfV2nFV5Rp6SNggUKkAAA=",
   "alt": "Chân dung chú rể trong bộ vest tối màu, tay chỉnh cà vạt"
- },
- {
-  "id": "hie03109",
-  "original": "HIE03109",
-  "chapter": "cung-dien",
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoQABgAPu1kqU4ppaOiMAgBMB2JYgCdAB6OyfkeN4sVcxbAAP7vgf78f9FACw2CC5stv2+asRmtxHjhLWRsTbMsRbFTRLQjtIyl0h1UeLaqlRNuFHibmgoNjrUey53tnI1UYNjDnGV8n5fovwY1AEk1bjAPFVAA",
-  "alt": "Cận cảnh chú rể chỉnh cà vạt, ánh nắng hắt một bên mặt"
  },
  {
   "id": "hie03237",
@@ -437,7 +392,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABwAwCdASoQABgALrV2u12jqampiYC0SgCdAENb2oLN820DtgAA/vQk8QPJMHcLwRZ851VBCix6WFSNJLIob+qRDlxhnHwJJO+TJY/vfBfIfzmqiTW8eLMIE4CwlNb0Bf83uw1rK4y6NPES8Io/PkVhnvYzCrETtcYgAAAA",
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwAgCdASoQABgAA4BaJQBOgCH+3IEqfRiIgAD+9CO05PoHJO2wU56gk8YFVaH1q/d+oxbvjjDPaq0j3146n+oWI4CHH1z3qOwK+NqGCzTFOp975dpcvu+quw6RtLiDND0TYveuIakq0rQxKWQzZ6LKtue6AAAA",
   "alt": "Cô dâu và chú rể ngồi bên nhau trên ghế dài, tà voan trải xuống sàn"
  },
  {
@@ -446,7 +401,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgMYsb3SRoLnjeEvKsoTAAAP6/kbrQrwWkgt0tm7Ue8fpBMJe6fKJIHCd+Qy+8sQjbEoKh1IcGkCaaJBQ3zJWvdNsaRyjiecgbOVUoJWcoP4iAq0RqkEKvBKqMQMJJudx1RRFgJBCMXka3f+ADTYEiiI0TL1O4RivkNjAAAA==",
+  "lqip": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBACdASoQABgAPu1iqk4ppaQiMAgBMB2JQBOgMYJbrS2CSVzSSCqVmZgA/r+Wm8JSHru62UTmfsXzaxEPi6YiYSZyUnQOENPgMKR6Aj71ooFVkOhAOYbJf5jbaMOxWbv4mkzt/FkP5XadhezGmC76jFHovfa5FUbW0zGdwTPHFSvqXCHcm8sswBpllgZU9VAAAA==",
   "alt": "Cô dâu và chú rể ngồi trên ghế dài, cùng nhìn về phía trước"
  },
  {
@@ -455,7 +410,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoQABgAPu1kqU2ppaQiMAgBMB2JQBOgBDmhIbsTsLDGc2MkAAD+v5G60Vm39UImU+BGdGv5AN+2a3HtDRDtO91haGFcDPqG8O+lWQ5dFBcNbauH08qd/9raqpexktKV9r889H12x0UM3ZVSxPRM2VAwQDTJ/MVccXi4yFmqhx9OdPIRZKJcUAAA",
+  "lqip": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAwCdASoQABgAPu1kqk4ppaQiMAgBMB2JQBOgBDKnAsx+WzuObDgAAP6/kbrRWzremLXAWJIAZEkKfoLACWczc1HQy5DcA+T+1FSnlNuJRZdwjLxFkWUfPkF82QitNgPz+x6MhtRwY2tWx/dBRH8AHJ15A2EAa3FmY2b+lG+uHZPwUH6T3OyaIAA=",
   "alt": "Cô dâu ngồi trên ghế dài, chú rể bên cạnh ngắm nhìn cô dâu"
  },
  {
@@ -464,7 +419,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgtQLYE0IIWoMPZakYQXsEAP5nX83HJq+w+81wgmH4JfN90Lr8KwzU0Tg6fnl2pyIfyxZ3Y7+EE8e2nY9L3Nlru0di4jzMBimgYc5b+bGeKOTghHo+febBVqKZorcNyPyBv4bP6XqJbwdp6NQciMuPIEI1eLLkYVENJjlyLSHtsgTewAAA",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOg7wDZXDngwNM51r1UgJ4AAP5nYJm1DrgsF57e+43yGivx8+roDzDZcfPIqETxU1gaqYuuO18hpd5bHuDi4N6fGgyFe5vfBfHn7mmDLWjM3iEXmuWPzcSEVCuu2ojtUKlLW7fGSwZW5/OvN4uUuLAUMCDh66TZdPTyudQUlKP22A+tcAAA",
   "alt": "Cận cảnh bó hoa lan trắng và đôi giày cưới đính đá của cô dâu"
  },
  {
@@ -473,7 +428,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAABQBACdASoQABgAPu1krU6ppaSiMAgBMB2JYwC7AYww32tQpbHot05Ees8AAP7i9ZAUHrI4G26YnMDRkFM31QZoLSDbZQ6cGi2qtqwnY9wfTvgl1sAhaGliJsTwd5tuCbinUBl8K10dimNVfH5OL92KIU+n5dl+n3qzuFbtyoAAAA==",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoQABgAPu1mq04ppaQiMAgBMB2JYwC7AYwS32c3hUouWdUZfLAAAP7i9ZAUApN2/mX22z3OJe2760u0iGwn3b4ohdrVtWE7HuD7+CiC6ZX5r/otVaCTXTqMh0eC8+SBx1eCacxR9YJKd9OPKJ21mucRCKpBF4kuMejZ1IAA",
   "alt": "Cô dâu ngồi một mình trên ghế dài, tay cầm bó hoa trắng"
  },
  {
@@ -482,7 +437,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1kq04ppaQiMAgBMB2JYwC7AB6XJCjy7plJR5JaAAD+9DLJCCaAMxa/nCtZyqP95AdrspFtTknljhDtYLnlxBAqABDgEBEtBltFU7RUcv3Lk9/3J1AfrN4Uq/b1HIb9PV1/BGKl91+WoDZpi3OCFyAAAAA=",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoQABgAPu1kqk2ppaQiMAgBMB2JYwAAUrmljW714PdSpN0AAP70MskIJoAQ7eCo+itk/LBc30b2c1XeiFEDw/8bePAIZ3xuXtMIzCNhF5ZVwParfj162MTPM/kj/pHbFKpNmD2tuL/Z9gDEFjh0swXb23WKakAA",
   "alt": "Cô dâu đứng giữa cầu thang, nâng tấm voan ren phủ qua đầu"
  },
  {
@@ -491,17 +446,8 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JQBOgBDuBs1QpOe98z9uDn+AA/vMiXeMwSm2OVzEgiHjYVs4POGl8HL1oYaThvyU+bWW2Bkupwr0p7EcLeAl0gfWI/YFXT348JvX+HjqzV0S3VJb5wCFkwQWTG9ZKdRlp20oCDsqRCv9nwKwPeOb81UAAAA==",
+  "lqip": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAQBACdASoQABgAPu1kqU2ppaQiMAgBMB2JQBOgBDuhBqgeqDwvndmUAAD+8yIIQV7FW0LrxgLUaGsauwsiWs+YBU14Fa22rcbyW1nmunj74NPCLIfXRtwK59480b+SP4rlFoB2yUPg2N5fYhq8mT40vl7ui/iBVgJ2TPElYGyWOpk1h+Ti7DhynmWRYAAA",
   "alt": "Chú rể nâng tấm voan của cô dâu trên bậc cầu thang"
- },
- {
-  "id": "hie03558",
-  "original": "HIE03558",
-  "chapter": "cung-dien",
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoQABgAPu1mqk4ppaOiMAgBMB2JQAALfYAB4KurmrdSltPAAP70IKUq5ykrtdAAHgoVk+Cg2QDS6aErSaifOUiYuhRpLf9z0n0Ht7ZQfEhnHJRlOuOCpj2bqsR1gLT9L2QKxKFqQEqzHzexgOX+x+5SzmLAneDAekkJxiAgAAA=",
-  "alt": "Cô dâu đứng trên cầu thang, tấm voan ren xoè rộng như cánh bướm"
  },
  {
   "id": "hie03698",
@@ -509,7 +455,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JYgCdAYvW324N6hCUulZwff5kAP7ypbFNemQENpOKah9TvokqDp5dLIitbptnTWQfwQKO58TekJU0n69LnysvjOM0Ifb/kgob5elEKpZDg7YCEd1JozyKjQPPJ0h+RN5iCXFDnl2p5ZkAAAA=",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoQABgAPu1iqk4ppaQiMAgBMB2JYgCdAYvW33iwsxl/+dT9Ox6UAAD+8qXPBX6rZZ5TtQJTU76QnUxNeqltjbuvD5YO4LKeGM8VOl1fKACaBwLg3fykQP/By0RP3N7GntNYoTJqnmKYmSkALoXIw24NNOTD+eX5Rs0o+up8AAA=",
   "alt": "Cô dâu đứng trên cầu thang, tấm voan ren xoè rộng hai bên"
  },
  {
@@ -518,7 +464,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoQABgAPu1krU2ppaSiMAgBMB2JZQABHuoFyL0YKzDCGdGy6iAA/v5ug6nGBCizjAhegbixV97whTtpii2t0yXPRSTiVNO84yDxByv28PITk/H1rjaGUP0CKTcDzKHR8TgLId2Wc6qTRLDzRC4LGfsf5xC1g1gAAAA=",
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAwBACdASoQABgAPu1mqk2ppaQiMAgBMB2JZQABHuoFuhQOX9wZXiWYpAAA/v5ug6nFN1w0h2COTqcnUXxEgkmXahLwe5IzgGO1fce7gnIFcflFfeHi/HlKqS6/yxmJxiVwLfTNvKu0YGudtQIYpbKcV1hI9TjiAAGgAA==",
   "alt": "Cô dâu và chú rể cùng đứng dưới tấm voan ren trên cầu thang"
  },
  {
@@ -527,7 +473,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoQABgAPu1kqk4ppaQiMAgBMB2JZQCsACHgU4Xrc5hb5eUjgAD+9CZhHIw9xk41KL9AV/zoTDeLiDxe2zrqHqSPFTYPcw7s77iM1WSyBpIW3Qj9HTm9aO+18S/n1vz0sJOqBoE0zwMWY3PFd3s79DsgAAA=",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBACdASoQABgAPu1kqU2ppaOiMAgBMB2JZQCsACHgUu0rLac+Js445oAA/vQmYRyMPcZONTVEqaQkYrIZBZpp28dKj7qeNR+auGeDB9aY402vBCPtuQPN05dK2CkfcHEArdJA3C0rPfgssv4J/jO076kc2eUWwIylcoAA",
   "alt": "Cô dâu và chú rể nhìn nhau trên cầu thang, tà voan trải dài theo bậc"
  },
  {
@@ -536,7 +482,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCsACHIdPLTFrc7KT7cDtQAAP70I2VfxCYdHf/ovoCn9EYJzCV6FwvK6GbfdU9pDMBRYt+HpsvMPDaaRQFmcnyfDi51x203W2yZzDDH9H8X3nmphedbK7L+vq4KkQ2GYITap7kZB33EkMhk/aNKXCyEcEZAtT1vKIDbMasYUWAlpAYAAA==",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCsACHhH7WWWYoE/Zm1c0FQAP70I2VfI0k7WFG0hxcGIDaRDtFZ5LPy5OfZjPfVT29gLzl7sPNmADIYLdDJb3fwokQ2VGdrBrOkPGr+QcehrmQQhfGXBfchKvt39ptUOhRM419/eUcRK9XtCVxhm3Nr/JZpB7fBBSyN7lvgLGAvAAA=",
   "alt": "Chú rể nâng tay cô dâu lên hôn, cô dâu mỉm cười"
  },
  {
@@ -545,7 +491,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADwAwCdASoQABgAPu1krU2ppaSiMAgBMB2JQBdgBDvqL1+item0tjPgAP70G4AYHMzbaQN0glNbtxWPonH0aGK/O4ujGSTWGSl2yGk59K5gWrqftFucDzBOq0GzZZwraLwLhcbeDY3SeNZDgAA=",
+  "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoQABgAPu1qrU8ppiQiMAgBMB2JQBdgBDvpk6EhrVwbAAD+9Bt/r2MGvqQNQXGmb4TQxVuh8L3+SxKjMH6dYeYdulKq5Dna2eDMdYvnmBQgYJ5H8apD8Zgehwd39iQDKWiHvtIA",
   "alt": "Cô dâu và chú rể đứng đối diện nhau trong vệt nắng trên cầu thang"
  },
  {
@@ -554,7 +500,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBWAA65yKFW2qAdaaoAAAOFFJ//yGXpDGvTICt95AeOMaVlzumXqBSOeb/6Wqsylr3gk6Il6aqtkiqgPceRGsP6FMkZwWjqHnBQktuT9Luyedu9EMYFBYKJoPjmvjjNWjizNbu2ZN8S3HvYatYlU2NxKzusEgEOmNkyuXz/LCN9AAAA=",
+  "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBWAMX1YbBJlfckPAsrNhkAA4UUZ461ND918I8rVT1fvR7H2L1CdVp+vK+86b2j6Wqs4nNmEkcJXfJDxNoiHP6BouWnfU6PNMctPJjlzYPi5TsfnHZdXtCTwota7No6V6/IVTlolLjj9peQ5stb67lWPe+RxYmSl8ZJ4A28SHoRkWvl4AA==",
   "alt": "Đôi tay chú rể ôm lấy cô dâu, nhẫn cưới lấp lánh trên nền váy ren"
  },
  {
@@ -563,7 +509,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUAnABEswNPzNyiPAAP7RRECPVTOMvCDOlyQpADQQZ61qLo8rN1wvkDCSHuSjhAGKYbnvQUeF/oIDvc7uPlIxpMmWEmQUGH0h5vjquiH3B/2EcioflHkSQ8FLHTuU38YZQ5GLs/XAAAA=",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABtRcDUtKGPoBG2s97KfQAA/tFE2Qr3QstwNOJJeJa6Q6qmuMJOS+91Ja0Xlr+IH9qyIsF2YUEsqfBJeb3VIZOyT2iPqkJhZRDf8MzAaspZtgfi0s8Fx00+n/vnTQCM2kby8AAA",
   "alt": "Cô dâu và chú rể cùng bước lên cầu thang dưới hành lang vòm"
  },
  {
@@ -572,7 +518,7 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABwVeLu01/oeW6HKYBw3mAA/vGBWbdHMe09IdMAN8mJA6X2qRXjZd1CXhU8wfc4Fx3GE8bIHoSvUlGPge/qNkNYdvvNWZSgJm9Y4vOKOIMMw8738CfyqVA9mGAAAA==",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JQBOmUABsOkVCSqp3Xq8ryAAA/vEOdoJD4nTqy+hRIkGmhkfy+FQwyBrkMVYTMAOAlSWSEVL9vKhw24L6RUvoM0T64jtpe4nHsdZCVFK6kbqZxm+e0//bh7MMAA==",
   "alt": "Cô dâu và chú rể đứng trên cầu thang dưới mái vòm, tà voan bay phía sau"
  },
  {
@@ -581,17 +527,8 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUAS3QvzjOe7xgdlVgAD+3ck8GAXZK0KuLp+URIo2qZgp4cXlltfP8JaIyi0ATWX7t5vfj+pMIYrF7dWB2dVBx0YMsbZt2Bhr7ecP8CLNPxyWURE5nKfAoBkZtzHi6AAA",
+  "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABpfaShnKhbMgAA/t3JPIJwGJbXWo9gyIMRs1elMjG4t/ieA1+Pp5QwjZIQ0dz9un2GL+rd5JBBLwy8vd+oY5Jkb0iovJz78yU4tcL8HHp/3qf2Q8NhlDEoDJ/sQOBkAAA=",
   "alt": "Đôi giày cưới đính đá, ba chiếc nhẫn và những cành lan trắng"
- },
- {
-  "id": "hie03982",
-  "original": "HIE03982",
-  "chapter": "cung-dien",
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JQBOmUABwR6W06nif2S3+fuIA/tmJcVjDYLCf281JBA9TkCzVW1n3lhCtqNY1iVDKrZTVdBv8T91OHvirNrtInyc2NIIVBKFVDyYaOAMHiFCfigIj76r4AAA=",
-  "alt": "Chú rể cài cúc áo vest dưới mái vòm"
  },
  {
   "id": "hie03997",
@@ -599,17 +536,8 @@
   "chapter": "cung-dien",
   "width": 1600,
   "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdAYw63nkuc7IfYlXOejnfq2AA/tKL3hSPWCS/ZyVDvnQHIXN+V+81HUo0eXWtWRmvAiLDx+IhJUkyfWhA6kq7Zbq8G09Ej/1IjxZsy7jzSqB28fxNQe+Qyla6SRZEB/z9nWRt6vY7tN0Kvk/NW9m/p9se06MfYv9+CjXYU+YXzkb1pAjGEB7JdkIAAAA=",
+  "lqip": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdAYvW3mcibt+7xjssAAD+0ovdkS1xdiky0yH+Du+Y/s+IXq7N+RCiHRb0BnjuExGawNoki0gVpwYtZpzjGISVSNPY5t34HATsR94i8iM58fnLrAIR21tPUpdn+k7dTZjmAHhuYb54u5jNor1vN7hDj7F/u90H4Fk7ryokV8e1E3c5wsKLIoAAAA==",
   "alt": "Chú rể đứng trước ô cửa sổ nhìn ra vườn cây"
- },
- {
-  "id": "hie03999",
-  "original": "HIE03999",
-  "chapter": "cung-dien",
-  "width": 1600,
-  "height": 2400,
-  "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JZwC7ACHfhd3E+Yj3+0gA/vKYRzYuVj1F2gLqPZUqATzWIScDrjA1L+TryI6DBSJ+YAAA",
-  "alt": "Chú rể chỉnh cà vạt, ánh nắng chiếu từ bên phải"
  },
  {
   "id": "phong-bi-1",
