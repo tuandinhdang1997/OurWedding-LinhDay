@@ -1,6 +1,9 @@
 // Danh sách ảnh gốc của thiệp nhà gái. File gốc chỉ được ĐỌC, không bao giờ bị sửa.
 //  • rose:  ../Rose KLinh, toàn bộ
 //  • cung-dien: ../tai-nguyen/Ảnh Chính thức/file, toàn bộ (ảnh HIE…, chụp ở cung điện)
+//  • trang-1:   ../tai-nguyen/Ảnh Chính thức/album 20x30 (bìa + 10 trang album in, ảnh cung điện)
+//  • trang-2:   ../tai-nguyen/Ảnh Chính thức/IN CD KHANH LINH (bìa + 12 trang album in, ảnh vườn hoa và studio)
+//  • anh-phong: ../tai-nguyen/Ảnh Chính thức/IN CD KHANH LINH, hai ảnh để bàn và hai ảnh phóng
 //  • khung: ảnh cho các khung riêng trên trang, không hiện trong album. box = [trái, trên, rộng, cao]
 //           tính bằng % ảnh gốc, dùng để cắt gần lại cho rõ mặt trong khung nhỏ.
 import fs from 'node:fs/promises';
@@ -30,9 +33,20 @@ export async function photoSources() {
       .filter((f) => /\.jpe?g$/i.test(f))
       .sort()
       .map((f) => ({ key: f.replace(/\.[^.]+$/, '').toUpperCase(), chapter, src: path.join(d, f) }));
+  // Trang album in: bìa trước, rồi theo số trang
+  const book = async (chapter, name, cover) => {
+    const d = await dir('tai-nguyen', 'Ảnh Chính thức', name);
+    const files = (await fs.readdir(d)).filter((f) => /\d\d\.jpe?g$/i.test(f)).sort();
+    return [cover, ...files].map((f, i) => ({ key: `${chapter}-${String(i).padStart(2, '0')}`.toUpperCase(), chapter, src: path.join(d, f) }));
+  };
+  const studio = await dir('tai-nguyen', 'Ảnh Chính thức', 'IN CD KHANH LINH');
+  const prints = { 'PHONG-1': 'anh phong (1).jpg', 'PHONG-2': 'anh phong (2).jpg', 'BAN-1': 'anh ban (1).jpg', 'BAN-2': 'anh ban (2).jpg' };
   return [
-    ...(await all('rose', rose)),
+    ...(await book('trang-1', 'album 20x30', 'BIA TAP CHI 20x30 docA.jpg')),
     ...(await all('cung-dien', official)),
+    ...(await book('trang-2', 'IN CD KHANH LINH', 'bia-doi.jpg')),
+    ...Object.entries(prints).map(([key, f]) => ({ key, chapter: 'anh-phong', src: path.join(studio, f) })),
+    ...(await all('rose', rose)),
     ...[
       { key: 'PHONG-BI-1', src: path.join(rose, 'HAN00256.jpg'), box: [24, 20, 60, 50.6] },
       { key: 'PHONG-BI-2', src: path.join(rose, 'HAN00283.jpg'), box: [21, 23, 58, 49] },

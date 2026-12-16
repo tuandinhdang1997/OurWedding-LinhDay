@@ -3,7 +3,7 @@ import { red } from '../config/do';
 import { hasGifts, mainEvent, wedding } from '../config/wedding';
 import { vnDate } from '../lib/dates';
 import { useMusic } from '../lib/music';
-import { albumPhotos } from '../lib/photos';
+import { photosOf } from '../lib/photos';
 import { Album } from '../vow/Album';
 import { GiftBox } from '../vow/GiftBox';
 import { readGuest } from '../vow/guest';
@@ -14,7 +14,7 @@ import { Art, Count, Form, Petals, Slider, Wishes, artUrl, at, k } from './parts
 
 /** Khung ảnh trượt: toàn bộ ảnh Rose và ảnh cung điện, xen kẽ hai bộ. */
 const GALLERY = (() => {
-  const [rose, palace] = ['rose', 'cung-dien'].map((c) => albumPhotos.filter((p) => p.chapter === c).map((p) => p.original));
+  const [rose, palace] = [photosOf('rose'), photosOf('cung-dien')].map((l) => l.map((p) => p.original));
   return rose.flatMap((k, i) => (palace[i] ? [k, palace[i]] : [k])); // Rose nhiều ảnh hơn nên duyệt theo Rose
 })();
 

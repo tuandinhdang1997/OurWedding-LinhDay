@@ -7,22 +7,25 @@ import path from 'node:path';
 import { APP, open, photoSources } from './photo-sources.mjs';
 
 const OUT = path.join(APP, 'public', 'images');
-const WIDTHS = [480, 960, 1600];
+// Trang album in có thêm bản 2400 để phóng to vẫn đọc được chữ nhỏ.
+const sizes = (p) => (p.chapter.startsWith('trang') ? [480, 960, 1600, 2400] : [480, 960, 1600]);
 const FORCE = process.argv.includes('--force');
 const alt = JSON.parse(await fs.readFile(path.join(APP, 'scripts', 'alt-text.json'), 'utf8'));
 
 async function processOne(p, id) {
   const dir = path.join(OUT, p.chapter);
   const file = (w, f) => path.join(dir, `${id}-${w}.${f}`);
+  const WIDTHS = sizes(p);
+  const max = WIDTHS.at(-1);
   let im;
   if (!FORCE && WIDTHS.every((w) => ['avif', 'webp'].every((f) => existsSync(file(w, f))))) {
-    const { width, height } = await sharp(file(1600, 'webp')).metadata();
+    const { width, height } = await sharp(file(max, 'webp')).metadata();
     const lqip = await sharp(file(480, 'webp')).resize({ width: 16 }).webp({ quality: 40 }).toBuffer();
     return { width, height, lqip };
   }
   await fs.mkdir(dir, { recursive: true });
-  // Giải mã ảnh gốc một lần, thu về 1600px (raw, không nén lại) rồi tạo các bản nhỏ hơn.
-  const { data, info } = await (await open(sharp, p)).resize({ width: 1600, withoutEnlargement: true }).raw().toBuffer({ resolveWithObject: true });
+  // Giải mã ảnh gốc một lần, thu về cỡ lớn nhất (raw, không nén lại) rồi tạo các bản nhỏ hơn.
+  const { data, info } = await (await open(sharp, p)).resize({ width: max, withoutEnlargement: true }).raw().toBuffer({ resolveWithObject: true });
   const input = () => sharp(data, { raw: { width: info.width, height: info.height, channels: info.channels } });
   for (const w of WIDTHS) {
     im = w >= info.width ? input() : input().resize({ width: w });

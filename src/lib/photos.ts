@@ -1,6 +1,6 @@
 import data from '../data/photos.json';
 
-export type Chapter = 'rose' | 'cung-dien' | 'khung';
+export type Chapter = 'trang-1' | 'cung-dien' | 'trang-2' | 'anh-phong' | 'rose' | 'khung';
 export type Photo = {
   id: string;
   original: string;
@@ -20,10 +20,11 @@ export function photo(key: string): Photo {
   return p;
 }
 
-/** Ảnh hiện trong album: toàn bộ ảnh Rose và ảnh cung điện. Ảnh 'khung' chỉ dùng trong các khung riêng trên trang. */
-export const albumPhotos = photos.filter((p) => p.chapter !== 'khung');
+/** Ảnh lẻ và trang album theo từng bộ. Ảnh 'khung' chỉ dùng trong các khung riêng trên trang. */
+export const photosOf = (c: Chapter) => photos.filter((p) => p.chapter === c);
 
-const WIDTHS = [480, 960, 1600];
+// Phải khớp với scripts/optimize-images.mjs
+const widths = (p: Photo) => (p.chapter.startsWith('trang') ? [480, 960, 1600, 2400] : [480, 960, 1600]);
 const BASE = import.meta.env.BASE_URL;
 export const src = (p: Photo, w: number, fmt: 'avif' | 'webp') => `${BASE}images/${p.chapter}/${p.id}-${w}.${fmt}`;
-export const srcSet = (p: Photo, fmt: 'avif' | 'webp') => WIDTHS.map((w) => `${src(p, w, fmt)} ${w}w`).join(', ');
+export const srcSet = (p: Photo, fmt: 'avif' | 'webp') => widths(p).map((w) => `${src(p, w, fmt)} ${w}w`).join(', ');

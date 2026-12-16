@@ -1237,6 +1237,45 @@ mark {
 .al h2 {
   font-size: calc(var(--u) * 7);
 }
+.al h3 {
+  margin: calc(var(--u) * 2.6) 0 calc(var(--u) * 1.4);
+  font-size: calc(var(--u) * 2.4);
+  font-weight: 400;
+  line-height: 1.25;
+}
+.al h3 small {
+  display: block;
+  font-size: calc(var(--u) * 1.15);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+/* Trang album in: hiện nguyên trang, không cắt */
+.al-p {
+  display: grid;
+  gap: calc(var(--u) * 0.9);
+}
+.al-p button,
+.al-f button {
+  position: relative;
+  box-shadow: 0 calc(var(--u) * 0.2) calc(var(--u) * 0.9) rgb(0 0 0 / 0.2);
+}
+.al-p .im,
+.al-f .im {
+  position: absolute;
+  inset: 0;
+}
+.al-f {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(var(--u) * 0.9);
+  margin-top: calc(var(--u) * 0.9);
+}
+.al-f button {
+  aspect-ratio: 0.72;
+}
+.al-g .full {
+  grid-column: span 6;
+}
 .al-g {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -2039,6 +2078,28 @@ mark {
   .al-in {
     container-type: inline-size;
   }
+  .al h3 {
+    margin: calc(var(--u) * 6) 0 calc(var(--u) * 3);
+    font-size: calc(var(--u) * 4.6);
+  }
+  .al h3 small {
+    font-size: calc(var(--u) * 1.7);
+  }
+  .al-p {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: calc(var(--u) * 2.4);
+  }
+  .al-p button:first-child {
+    grid-column: 1 / -1; /* bìa */
+    justify-self: center;
+    width: 62%;
+  }
+  .al-f {
+    grid-template-columns: repeat(4, 1fr);
+    gap: calc(var(--u) * 2.4);
+    margin-top: calc(var(--u) * 2.4);
+  }
   .al-g {
     grid-template-columns: repeat(6, 1fr);
     grid-auto-rows: calc((100cqw - var(--u) * 6) / 4); /* ô nhỏ tỉ lệ 2:3; cố định để hàng toàn ảnh lớn không bị xẹp */
@@ -2052,6 +2113,10 @@ mark {
     grid-column: span 1;
     grid-row: span 1;
     aspect-ratio: 2 / 3;
+  }
+  .al-g .ls.ls.ls {
+    grid-column: span 2;
+    aspect-ratio: auto;
   }
   .al-g .xl.xl.xl {
     grid-column: span 2;
