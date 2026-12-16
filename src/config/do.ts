@@ -6,6 +6,9 @@
 // =============================================================================
 
 export const red = {
+  /** Phong bì đóng trước khi vào thiệp, khách chạm để mở (và nhạc bắt đầu phát). Ghi false để bỏ. */
+  cover: true,
+
   strip: ['PHONG-BI-1', 'PHONG-BI-2'],
   hero: { photo: 'HAN00871' },
   where: { photo: 'HAN00707' },

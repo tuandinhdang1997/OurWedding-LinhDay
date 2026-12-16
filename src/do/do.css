@@ -20,6 +20,11 @@
   src: url('/do/font/hoatay.woff2') format('woff2');
   font-display: swap;
 }
+@font-face {
+  font-family: 'Hastegi';
+  src: url('/do/font/hastegi.woff2') format('woff2');
+  font-display: swap;
+}
 :root {
   --wine: #7b1212;
   --k: calc(min(100vw, 420px) / 420);
@@ -93,6 +98,115 @@ html {
   left: 0;
   top: 0;
   width: calc(var(--k) * 420);
+}
+
+/* 0. Phong bì đóng trước khi vào thiệp */
+.cvr {
+  --k: calc(min(100vw, 420px, 100svh * 0.549) / 420); /* luôn vừa một màn hình, kể cả máy thấp */
+  position: fixed;
+  z-index: 20;
+  inset: 0;
+  display: block;
+  width: 100%;
+  background: #fff;
+  color: var(--wine);
+  cursor: pointer;
+  outline: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+.cvr-c {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: min(100vw, 420px);
+  height: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  background-size: min(100vw, 420px) auto;
+}
+.cvr-f {
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+.cvr-f.b {
+  top: auto;
+  bottom: 0;
+  scale: 1 -1;
+}
+.cvr-b {
+  position: relative;
+  width: calc(var(--k) * 420);
+  height: calc(var(--k) * 765);
+}
+.cvr .ha {
+  font-family: 'Hastegi', 'British Green', serif;
+  text-transform: uppercase;
+  line-height: 1.6;
+}
+.cvr-n {
+  padding: 0 calc(var(--k) * 24);
+  line-height: 1.6;
+  text-wrap: balance;
+}
+.cvr-e {
+  filter: saturate(78%);
+}
+.up1,
+.up2,
+.up3 {
+  animation: up 1s 0.2s ease backwards;
+}
+.up2 {
+  animation-duration: 1.4s;
+  animation-delay: 0.5s;
+}
+.up3 {
+  animation-delay: 0.8s;
+}
+@keyframes up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+.cvr-h {
+  animation: tap 1.6s 1.3s ease infinite backwards;
+}
+@keyframes tap {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  35% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  50% {
+    transform: scale(0.9);
+  }
+  65%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+/* Mở: phong bì phóng nhẹ rồi tan dần, bên dưới là phong bì đã mở của thiệp */
+.cvr.out {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.9s 0.15s ease;
+}
+.cvr.out .cvr-b {
+  scale: 1.12;
+  transition: scale 1.05s cubic-bezier(0.3, 0, 0.3, 1);
+}
+/* Giữ hiệu ứng của trang cho tới khi phong bì được mở */
+.hold .rise {
+  animation-play-state: paused;
 }
 
 /* 1. Phong bì mở ra */

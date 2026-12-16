@@ -1,14 +1,12 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { wedding } from '../config/wedding';
-import { storage } from './hooks';
 
-const PREF = 'tuan-linh-music';
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 type MusicApi = {
   index: number;
   playing: boolean;
-  /** Gọi trong sự kiện bấm "Mở thiệp" — trình duyệt chỉ cho phát nhạc sau một cú chạm. */
+  /** Gọi trong sự kiện bấm mở phong bì — trình duyệt chỉ cho phát nhạc sau một cú chạm. */
   begin: () => void;
   toggle: () => void;
   next: () => void;
@@ -92,19 +90,13 @@ export function MusicProvider({ children }: { children: ReactNode }) {
       index,
       playing,
       begin: () => {
-        if (storage.get(PREF) !== 'off') start(indexRef.current);
+        if (audio.paused) start(indexRef.current);
       },
       toggle: () => {
-        if (audio.paused) {
-          storage.set(PREF, 'on');
-          start(indexRef.current);
-        } else {
-          storage.set(PREF, 'off');
-          audio.pause();
-        }
+        if (audio.paused) start(indexRef.current);
+        else audio.pause();
       },
       next: () => {
-        storage.set(PREF, 'on');
         start((indexRef.current + 1) % tracks.length);
       },
     }),

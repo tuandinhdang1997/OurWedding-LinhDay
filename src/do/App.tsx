@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { red } from '../config/do';
 import { hasGifts, mainEvent, wedding } from '../config/wedding';
 import { vnDate } from '../lib/dates';
+import { useLockScroll } from '../lib/hooks';
 import { useMusic } from '../lib/music';
 import { photosOf } from '../lib/photos';
 import { Album } from '../vow/Album';
@@ -10,6 +11,7 @@ import { readGuest } from '../vow/guest';
 import { LinkMaker } from '../vow/LinkMaker';
 import { MusicButton } from '../vow/parts';
 import { Img, Missing, useReveal } from '../vow/ui';
+import { Cover } from './Cover';
 import { Art, Count, Form, Petals, Slider, Wishes, artUrl, at, k } from './parts';
 
 /** Khung ảnh trượt: toàn bộ ảnh Rose và ảnh cung điện, xen kẽ hai bộ. */
@@ -28,7 +30,10 @@ export function App() {
   const [view, setView] = useState<null | 'album' | 'gift'>(null);
   // Công cụ tạo link cho từng khách: mở <địa chỉ trang>#tao-link
   const [maker, setMaker] = useState(() => location.hash === '#tao-link');
-  const ref = useReveal(!maker);
+  // 'on': phong bì đang đóng · 'out': đang mở ra · 'off': đã vào thiệp
+  const [cover, setCover] = useState<'on' | 'out' | 'off'>(red.cover && !maker ? 'on' : 'off');
+  const ref = useReveal(!maker && cover !== 'on');
+  useLockScroll(cover === 'on');
 
   useEffect(() => {
     const pop = () => setView(null); // nút Back của điện thoại chỉ đóng lớp phủ
@@ -36,7 +41,7 @@ export function App() {
     return () => removeEventListener('popstate', pop);
   }, []);
   useEffect(() => {
-    // Trình duyệt chỉ cho phát nhạc sau cú bấm đầu tiên của khách
+    // Trình duyệt chỉ cho phát nhạc sau cú bấm đầu tiên của khách, thường chính là cú bấm mở phong bì
     const first = (e: MouseEvent) => {
       if (!(e.target as Element).closest('.mus')) music.begin();
       removeEventListener('click', first, true);
@@ -46,6 +51,10 @@ export function App() {
     // chỉ gắn một lần
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  const openCover = () => {
+    setCover('out');
+    setTimeout(() => setCover('off'), 1100);
+  };
 
   const show = (v: 'album' | 'gift') => {
     history.pushState({ v }, '');
@@ -76,7 +85,7 @@ export function App() {
   const first = 165 + (276 - gap * steps) / 2;
 
   return (
-    <div className="wrap rd" ref={ref} style={{ backgroundImage: artUrl('paper') }}>
+    <div className={`wrap rd ${cover === 'on' ? 'hold' : ''}`} ref={ref} style={{ backgroundImage: artUrl('paper') }}>
       <main>
         {/* 1 — Phong bì mở ra */}
         <section className="sec do-open">
@@ -347,6 +356,7 @@ export function App() {
       </main>
 
       <MusicButton />
+      {cover !== 'off' && <Cover guest={guest} date={d ? `${d.dd}.${d.mm}.${d.yyyy}` : ''} leaving={cover === 'out'} onOpen={openCover} />}
       {view === 'album' && <Album onClose={hide} />}
       {view === 'gift' && <GiftBox onClose={hide} />}
     </div>

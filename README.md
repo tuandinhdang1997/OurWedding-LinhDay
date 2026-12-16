@@ -35,6 +35,8 @@ Khoảng 1 phút sau trang sẽ cập nhật.
 
 ## 4. Gửi thiệp cho khách
 
+Khách mở link sẽ thấy phong bì đóng ghi tên mình (không có tên thì ghi "Quý khách"), chạm vào để mở thiệp và nhạc bắt đầu phát. Phần này nằm ở `src/do/Cover.tsx`; muốn bỏ thì đặt `cover: false` trong `src/config/do.ts`.
+
 Mở https://tuandinhdang1997.github.io/our-wedding-linh-day/#tao-link, dán danh sách tên (mỗi người một dòng) rồi sao chép link riêng của từng khách. Thêm `?to=Anh+Nam` vào cuối link cũng được.
 
 ## 5. Xác nhận tham dự
