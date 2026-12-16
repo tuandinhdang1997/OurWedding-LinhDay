@@ -67,5 +67,5 @@ const panels = await Promise.all(
 await sharp({ create: { width: 1200, height: 630, channels: 3, background: '#FAF6F0' } })
   .composite(panels.map((buf, i) => ({ input: buf, left: gutter + i * (panelW + gutter), top: gutter })))
   .jpeg({ quality: 85, mozjpeg: true })
-  .toFile(path.join(APP, 'public', 'og-image.jpg'));
+  .toFile(path.join(APP, 'public', 'og-2.jpg'));
 console.log(`Xong ${photos.length} ảnh trong ${((Date.now() - t0) / 1000).toFixed(0)} giây.`);
